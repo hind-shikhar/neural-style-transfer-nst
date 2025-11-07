@@ -1,3 +1,5 @@
+!pip install torch torchvision
+
 import torch
 from torch import nn
 from torchvision import models, transforms
