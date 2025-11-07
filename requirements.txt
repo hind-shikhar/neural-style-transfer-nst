@@ -1,0 +1,6 @@
+torch
+torchvision
+numpy<2
+Pillow
+matplotlib
+gradio
