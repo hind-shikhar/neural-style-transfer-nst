@@ -101,8 +101,8 @@ def run_style_transfer(content_image, style_image):
 demo = gr.Interface(
     fn=run_style_transfer,
     inputs=[
-        gr.Image(label="Upload Content Image"),
-        gr.Image(label="Upload Style Image"),
+        gr.Image(type="filepath", label="Upload Content Image"),
+        gr.Image(type="filepath", label="Upload Style Image"),
     ],
     outputs=gr.Image(label="Stylized Output"),
     title="🎨 Neural Style Transfer",
