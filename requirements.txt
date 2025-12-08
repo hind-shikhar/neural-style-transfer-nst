@@ -1,6 +1,9 @@
 torch
 torchvision
-numpy<2
 Pillow
-matplotlib
 gradio
+simple-image-download
+nsfw-image-detector
+faster-whisper
+numpy
+requests
