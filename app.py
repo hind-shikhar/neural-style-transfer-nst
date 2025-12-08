@@ -372,12 +372,12 @@ with gr.Blocks() as demo:
         )
 
         content_audio = gr.Audio(
-            source="microphone",
+            sources=["microphone"],
             type="filepath",
             label="Speak Content Description"
         )
         style_audio = gr.Audio(
-            source="microphone",
+            sources=["microphone"],
             type="filepath",
             label="Speak Style Description"
         )
