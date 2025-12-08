@@ -343,8 +343,7 @@ with gr.Blocks() as demo:
     gr.Markdown(
         "Choose either:\n"
         "- **Upload images** for content & style\n"
-        "- **Or speak descriptions** and we’ll fetch Google images (5 candidates), "
-        "filter NSFW, crop/resize, and pick the best."
+        "- **Or speak descriptions** "
     )
 
     with gr.Tab("🖼 Upload Images"):
