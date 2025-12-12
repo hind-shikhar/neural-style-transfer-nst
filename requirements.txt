@@ -7,3 +7,4 @@ nsfw-image-detector
 faster-whisper
 numpy
 requests
+matplotlib
