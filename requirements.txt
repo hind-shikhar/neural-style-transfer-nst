@@ -2,9 +2,6 @@ torch
 torchvision
 Pillow
 gradio
-simple-image-download
-nsfw-image-detector
-faster-whisper
 numpy
 requests
 matplotlib
